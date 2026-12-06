@@ -29,3 +29,5 @@ node_modules/
 __pycache__/
 logs/
 *.log
+*.db-shm
+*.db-wal
